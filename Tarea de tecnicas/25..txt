@@ -1,0 +1,15 @@
+const prompt = require('prompt-sync')();
+function Primo() {
+    let numero = parseInt(prompt("Ingrese un número: "));
+    if (numero <= 1) {
+        return "El número no es primo";
+    }
+    for (let i = 2; i < numero; i++) {
+        if (numero % i === 0) {
+            return "El número no es primo";
+        }
+    }
+    return "El número es primo";
+}
+let resp = Primo()
+console.log(resp);

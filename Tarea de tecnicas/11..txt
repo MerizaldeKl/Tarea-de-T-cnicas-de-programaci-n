@@ -1,0 +1,18 @@
+const prompt = require('prompt-sync')();
+let monto = parseFloat(prompt("Ingrese su total de compra: "));
+let descuento = 0;
+let total = 0;
+if (monto >= 150) {
+    descuento = monto * 0.15;
+    total = monto - descuento;
+    console.log(`Descuento del 15%: ${descuento}`);
+    console.log(`Total a pagar: ${total}`);
+} else if (monto >= 100 && monto < 150) {
+    descuento = monto * 0.10;
+    total = monto - descuento;
+    console.log(`Descuento del 10%: ${descuento}`);
+    console.log(`Total a pagar: ${total}`);
+} else {
+    console.log("No aplica descuento");
+    console.log(`Total a pagar: ${monto}`);
+}

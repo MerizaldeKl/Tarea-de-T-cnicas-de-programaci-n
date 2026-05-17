@@ -1,0 +1,23 @@
+const prompt = require('prompt-sync')();
+console.log("===== MENÚ =====");
+console.log("1. Saludar");
+console.log("2. Mostrar fecha");
+console.log("3. Mostrar mensaje motivacional");
+console.log("4. Salir");
+let opcion = parseInt(prompt("Seleccione una opción: "));
+switch (opcion) {
+    case 1:
+        console.log("Hola, bienvenido");
+        break;
+    case 2:
+        console.log("Hoy es domingo");
+        break;
+    case 3:
+        console.log("Stay hard");
+        break;
+    case 4:
+        console.log("Saliendo del sistema");
+        break;
+    default:
+        console.log("Error: opción inválida");
+}

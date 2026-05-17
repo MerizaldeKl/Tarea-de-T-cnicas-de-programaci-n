@@ -1,0 +1,8 @@
+const prompt = require('prompt-sync')();
+let numero = 1;
+let suma = 0;
+while (numero !== 0) {
+    numero = parseInt(prompt("Ingrese un número (0 para terminar de sumar): "));
+    suma = suma + numero;
+}
+console.log(`La suma total es: ${suma}`);

@@ -1,0 +1,13 @@
+const prompt = require('prompt-sync')();
+let nota = parseInt(prompt("Ingrese una nota de 0 a 10: "));
+if (nota < 0 || nota > 10) {
+    console.log("Error: nota fuera de rango");
+} else if (nota >= 9) {
+    console.log("A - Excelente");
+} else if (nota >= 7) {
+    console.log("B - Bueno");
+} else if (nota >= 5) {
+    console.log("C - Regular");
+} else {
+    console.log("D - Reprobado");
+}

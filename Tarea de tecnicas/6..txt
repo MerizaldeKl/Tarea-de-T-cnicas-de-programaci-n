@@ -1,0 +1,7 @@
+const prompt = require('prompt-sync')();
+let edad = parseInt(prompt("Ingrese su edad a verificar."));
+if(edad >= 18){
+    console.log(`Usted es mayor de edad.`);
+}else{
+    console.log(`No es mayor de edad.`);
+}

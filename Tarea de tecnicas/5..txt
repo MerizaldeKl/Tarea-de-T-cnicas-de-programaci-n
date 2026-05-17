@@ -1,0 +1,4 @@
+const prompt = require('prompt-sync')();
+let Celsius = parseInt(prompt("Ingrese solo el número de grados Celsius."))
+let Fahrenheit = (1.8 * Celsius) + 32
+console.log(`La conversión es igual a: °F = ${Fahrenheit}`)

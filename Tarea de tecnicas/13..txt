@@ -1,0 +1,10 @@
+const prompt = require('prompt-sync')();
+let usuarioBD = "admin";
+let contraseñaBD = "1234";
+let usuario = prompt("Ingrese su usuario: ");
+let contraseña = prompt("Ingrese su contraseña: ");
+if (usuario === usuarioBD && contraseña === contraseñaBD) {
+    console.log("Acceso Concedido");
+} else {
+    console.log("Acceso Denegado");
+}

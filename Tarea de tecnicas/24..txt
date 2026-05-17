@@ -1,0 +1,10 @@
+const prompt = require('prompt-sync')();
+function calcularPromedio() {
+    let nota1 = parseFloat(prompt("Ingrese la primera nota: "));
+    let nota2 = parseFloat(prompt("Ingrese la segunda nota: "));
+    let nota3 = parseFloat(prompt("Ingrese la tercera nota: "));
+    let promedio = (nota1 + nota2 + nota3) / 3;
+    return promedio;
+}
+let resultado = calcularPromedio();
+console.log(`El promedio es: ${resultado}`);

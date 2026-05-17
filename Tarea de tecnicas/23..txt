@@ -1,0 +1,33 @@
+const prompt = require('prompt-sync')();
+let numeroSecreto = 25;
+let intento;
+let intentos = 5;
+while (intentos > 0) {
+    intento = parseInt(prompt("Adivine el número: "));
+    if (intento === numeroSecreto) {
+        console.log("¡Correcto! Adivinaste el número");
+        break;
+    } else if (intento > numeroSecreto) {
+        console.log("Te pasaste del número");
+    } else {
+        console.log("Estás por debajo del número");
+    }
+
+    let diferencia = numeroSecreto - intento;
+    if (diferencia < 0) {
+        diferencia = diferencia * -1;
+    }
+
+    if (diferencia <= 3) {
+        console.log("Estás muy cerca");
+    } else if (diferencia <= 10) {
+        console.log("Estás cerca");
+    } else {
+        console.log("Estás lejos");
+    }
+    intentos--;
+    console.log(`Intentos restantes: ${intentos}`);
+}
+if (intento !== numeroSecreto) {
+    console.log(`Perdiste. El número era ${numeroSecreto}`);
+}

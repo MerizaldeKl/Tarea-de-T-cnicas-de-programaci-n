@@ -1,0 +1,7 @@
+const prompt = require('prompt-sync')();
+let numero = parseInt(prompt("Ingrese el número a verificar"));
+if(numero % 2 === 0){
+    console.log(`${numero} es par.`)
+}else{
+    console.log(`${numero} es impar.`)
+}

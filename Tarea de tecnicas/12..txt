@@ -1,0 +1,13 @@
+const prompt = require('prompt-sync')();
+let edad = parseInt(prompt("Ingrese su edad a validar."));
+if (edad >= 0){
+    if (edad >= 0 && edad <= 12){
+        console.log (`Estas en tu niñez.`);
+    } else if (edad > 12 && edad <= 17){
+        console.log (`Estas en tu juventud.`);
+    }else{
+        console.log(`Usted es un adulto.`)
+    }
+}else{
+    console.log(`El número es negativo para proceder a validar.`);
+}

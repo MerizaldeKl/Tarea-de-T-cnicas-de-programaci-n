@@ -1,0 +1,5 @@
+const prompt = require('prompt-sync')();
+let base = parseInt(prompt("Ingrese el valor de la base del rectangulo"))
+let altura = parseInt(prompt("Ingrese el valor de la altura del rectangulo"))
+let area = base * altura
+console.log(`El área del rectangulo es: ${area}.`)
